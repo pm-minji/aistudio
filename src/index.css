@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #110b1a;
+  --color-surface: #110b1a;
+  --color-surface-low: #171022;
+  --color-surface-container: #1e162b;
+  --color-surface-high: #251b33;
+  --color-surface-highest: #2c203d;
+  --color-surface-bright: #332646;
+
+  --color-primary: #e2cbff;
+  --color-primary-container: #d5bbf9;
+  --color-primary-fixed: #d5bbf9;
+  --color-on-primary: #543f74;
+  --color-on-primary-fixed: #362154;
+
+  --color-secondary: #72d7cb;
+  --color-secondary-container: #002b27;
+  --color-on-secondary: #004942;
+
+  --color-tertiary: #ffc9da;
+  --color-tertiary-container: #fbb6ce;
+  --color-on-tertiary: #6e3b4f;
+
+  --color-on-surface: #efdfff;
+  --color-on-surface-variant: #b4a5c8;
+  --color-outline: #7e6f90;
+  --color-outline-variant: #4f4261;
+
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body;
+  }
+  h1, h2, h3, h4, h5, h6, .font-serif {
+    @apply font-headline;
+  }
+}
+
+.glass-card {
+  background: rgba(44, 32, 61, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(226, 203, 255, 0.1);
+}
+
+.polaroid {
+  background: #efdfff;
+  padding: 12px 12px 48px 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.canvas-shadow {
+  box-shadow: 0 0 80px rgba(226, 203, 255, 0.05);
+}
+
+.blur-canvas {
+  filter: blur(8px) brightness(0.4);
+}
+
+.asymmetric-glow {
+  background: radial-gradient(circle at top right, rgba(226, 203, 255, 0.15), transparent 50%),
+              radial-gradient(circle at bottom left, rgba(114, 215, 203, 0.1), transparent 50%);
+}
